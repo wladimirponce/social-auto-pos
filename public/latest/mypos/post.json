@@ -1,0 +1,36 @@
+{
+  "id": "mypos-01",
+  "day_label": "Lunes · Control de Caja",
+  "badge": "MYPOS.CL · POS + IA",
+  "headline": "Vendes bien todo el mes... ¿y por qué no queda plata?",
+  "subheadline": "Caja descuadrada, stock sin control y compras a ojo te quitan margen todos los días.",
+  "bullets": [
+    "Cuadre de caja por turno, usuario y sucursal",
+    "Boletas y facturas SII en una sola pantalla",
+    "Planes desde $19.990 + IVA/mes · Sin permanencia"
+  ],
+  "card_title": "Resumen Diario · MyPOS",
+  "card_rows": [
+    [
+      "Ventas de hoy",
+      "$428.900",
+      "ok"
+    ],
+    [
+      "Estado de caja",
+      "Cuadrada ✓",
+      "ok"
+    ],
+    [
+      "Stock crítico",
+      "18 productos",
+      "warn"
+    ]
+  ],
+  "keyword": "CONTROL",
+  "cta_banner": "Comenta CONTROL y te envío el acceso + planes",
+  "url": "https://mypos.cl/?utm_source=social&utm_medium=organic&utm_campaign=mypos-01",
+  "whatsapp_url": "https://wa.me/56949139266?text=Hola,%20vi%20el%20post%20de%20control%20de%20caja%20y%20quiero%20informaci%C3%B3n%20de%20MyPOS",
+  "caption": "Tu negocio puede vender bien y aun así perder plata. 📉\n\nSi la caja no siempre cuadra, el stock no refleja la realidad y emites boletas en un sistema aparte, estás trabajando el doble y ganando menos.\n\nCon MyPOS.cl ordenas ventas, DTE SII, caja, stock, compras y reportes desde una sola cuenta — sin cobro por usuario y desde $19.990 + IVA/mes.\n\n👇 Comenta CONTROL y te enviamos el link directo y planes por mensaje.\n🔗 También puedes entrar directo desde el link en nuestra bio: mypos.cl\n\n#MyPOSChile #POSChile #MinimarketChile #ComercioChile #PymeChile #BoletaElectronicaSII #ControlDeCaja",
+  "fb_first_comment": "👉 Ordena tu caja y stock hoy en MyPOS.cl (desde $19.990 + IVA/mes, sin permanencia): https://mypos.cl/register?plan=mypos-start&utm_source=facebook&utm_medium=comment&utm_campaign=mypos-01\n💬 ¿Tienes 2 o más locales? Habla directo por WhatsApp: https://wa.me/56949139266?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20MyPOS"
+}
