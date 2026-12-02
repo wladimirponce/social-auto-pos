@@ -1,35 +1,35 @@
 {
-  "id": "solovende-01",
-  "day_label": "Lunes · $0 en Equipos",
-  "badge": "SOLOVENDE.CL · $0 EN EQUIPOS",
-  "headline": "No compres ni arriendes máquina POS cara",
-  "subheadline": "Tu caja con Boleta SII funciona directo en tu celular Android o PC, escaneando con la cámara.",
+  "id": "solovende-03",
+  "day_label": "Miércoles · Utilidad Real",
+  "badge": "CIERRE DIARIO POR CORREO",
+  "headline": "Al cerrar el día sabes cuánto ganaste DE VERDAD",
+  "subheadline": "SoloVende cruza ventas, costo de lo vendido y gastos fijos, y te envía el cierre a tu correo.",
   "bullets": [
-    "Boleta, Factura, Guía y Nota de Crédito SII integradas",
-    "Escanea códigos de barra con la cámara de tu celular",
-    "30 días GRATIS sin tarjeta · Luego $10.000 + IVA/mes"
+    "Utilidad neta real diaria, no solo la plata en caja",
+    "Control de fiado y abonos por cliente",
+    "Resumen de IVA e informes listos para tu F29"
   ],
-  "card_title": "SoloVende.cl · Tu Caja Hoy",
+  "card_title": "Cierre del Día · Enviado a tu correo",
   "card_rows": [
     [
-      "Inversión en máquina",
-      "$0 (usa tu celular/PC)",
-      "ok"
+      "Ventas del día",
+      "$485.200",
+      "neutral"
     ],
     [
-      "Prueba sin riesgo",
-      "30 días GRATIS",
-      "ok"
+      "Costos + Gastos fijos",
+      "-$336.700",
+      "warn"
     ],
     [
-      "Plan mensual",
-      "$10.000 + IVA / mes",
+      "Utilidad neta real",
+      "$148.500 ✓",
       "ok"
     ]
   ],
-  "keyword": "GRATIS",
-  "cta_banner": "Comenta GRATIS y pruébalo 30 días sin tarjeta",
-  "url": "https://solovende.cl/?utm_source=social&utm_medium=organic&utm_campaign=solovende-01",
-  "caption": "¿Para qué comprar o arrendar una máquina POS cara si ya tienes un celular o computador en el mesón? 📱💻\n\nCon SoloVende.cl cobras en segundos, escaneas con la cámara del celular, emites Boleta y Factura SII y controlas tu stock.\n\n✅ 30 días GRATIS (sin pedir tarjeta)\n✅ Luego solo $10.000 + IVA/mes por local (hasta 2 cajas, usuarios ilimitados)\n✅ Sin contratos de permanencia\n\n👇 Comenta GRATIS y te enviamos el link directo para crear tu comercio en 1 minuto.\n\n#SoloVendeChile #AlmacenDeBarrio #MinimarketChile #BoletaSII #EmprendedoresChile #POSChile",
-  "fb_first_comment": "🎁 Prueba SoloVende 30 días GRATIS sin tarjeta aquí: https://solovende.cl/?utm_source=facebook&utm_medium=comment&utm_campaign=solovende-01"
+  "keyword": "GANANCIA",
+  "cta_banner": "Comenta GANANCIA y activa tus 30 días gratis",
+  "url": "https://solovende.cl/?utm_source=social&utm_medium=organic&utm_campaign=solovende-03",
+  "caption": "Vender harto todo el mes y no saber cuánto te quedó realmente en el bolsillo es el dolor #1 del comercio de barrio. 💸\n\nSoloVende.cl te manda todos los días el cierre a tu correo con tus ventas, costos, gastos fijos, fiado pendiente y tu UTILIDAD NETA REAL.\n\nAdemás: 30 días gratis sin tarjeta y luego solo $10.000 + IVA/mes.\n\n👇 Comenta GANANCIA y te enviamos el acceso gratis.\n\n#SoloVendeChile #PymeChile #AlmacenChile #MinimarketChile #NegocioPropio",
+  "fb_first_comment": "📊 Recibe tu utilidad real diaria por correo. Prueba SoloVende 30 días gratis aquí: https://solovende.cl/?utm_source=facebook&utm_medium=comment&utm_campaign=solovende-03"
 }
