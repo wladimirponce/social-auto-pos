@@ -1,35 +1,35 @@
 {
-  "id": "solovende-03",
-  "day_label": "Miércoles · Utilidad Real",
-  "badge": "CIERRE DIARIO POR CORREO",
-  "headline": "Al cerrar el día sabes cuánto ganaste DE VERDAD",
-  "subheadline": "SoloVende cruza ventas, costo de lo vendido y gastos fijos, y te envía el cierre a tu correo.",
+  "id": "solovende-04",
+  "day_label": "Jueves · Comparativa",
+  "badge": "COMPARA ANTES DE DECIDIR",
+  "headline": "¿Por qué SoloVende y no el cuaderno o la máquina cara?",
+  "subheadline": "Todo incluido en un solo plan simple de $10.000 + IVA/mes (o $8.333/mes en plan anual).",
   "bullets": [
-    "Utilidad neta real diaria, no solo la plata en caja",
-    "Control de fiado y abonos por cliente",
-    "Resumen de IVA e informes listos para tu F29"
+    "Equipo necesario: Tu celular o PC ($0 extra)",
+    "Boleta y Factura SII + Offline + Inventario y vencimientos",
+    "Sin contratos de permanencia · Descargas tus datos en ZIP"
   ],
-  "card_title": "Cierre del Día · Enviado a tu correo",
+  "card_title": "SoloVende vs Alternativas",
   "card_rows": [
     [
-      "Ventas del día",
-      "$485.200",
-      "neutral"
-    ],
-    [
-      "Costos + Gastos fijos",
-      "-$336.700",
+      "Cuaderno + Portal SII",
+      "Lento y sin stock",
       "warn"
     ],
     [
-      "Utilidad neta real",
-      "$148.500 ✓",
+      "Máquina POS tradicional",
+      "Cara y con contrato",
+      "warn"
+    ],
+    [
+      "SoloVende.cl",
+      "$10.000/mes · Sin amarre",
       "ok"
     ]
   ],
-  "keyword": "GANANCIA",
-  "cta_banner": "Comenta GANANCIA y activa tus 30 días gratis",
-  "url": "https://solovende.cl/?utm_source=social&utm_medium=organic&utm_campaign=solovende-03",
-  "caption": "Vender harto todo el mes y no saber cuánto te quedó realmente en el bolsillo es el dolor #1 del comercio de barrio. 💸\n\nSoloVende.cl te manda todos los días el cierre a tu correo con tus ventas, costos, gastos fijos, fiado pendiente y tu UTILIDAD NETA REAL.\n\nAdemás: 30 días gratis sin tarjeta y luego solo $10.000 + IVA/mes.\n\n👇 Comenta GANANCIA y te enviamos el acceso gratis.\n\n#SoloVendeChile #PymeChile #AlmacenChile #MinimarketChile #NegocioPropio",
-  "fb_first_comment": "📊 Recibe tu utilidad real diaria por correo. Prueba SoloVende 30 días gratis aquí: https://solovende.cl/?utm_source=facebook&utm_medium=comment&utm_campaign=solovende-03"
+  "keyword": "PRECIO",
+  "cta_banner": "Comenta PRECIO y pruébalo 30 días gratis hoy",
+  "url": "https://solovende.cl/#precios&utm_source=social&utm_medium=organic&utm_campaign=solovende-04",
+  "caption": "Antes de amarrarte con una máquina POS cara o seguir perdiendo tiempo haciendo boletas una por una en el portal del SII, compara: 👇\n\n✅ SoloVende.cl usa tu propio celular o PC\n✅ Incluye hasta 2 cajas y usuarios ilimitados por local\n✅ Boleta, Factura, Guía y Nota de Crédito SII\n✅ Modo Offline + Inventario + Lotes y vencimientos + Fiado\n✅ 30 días GRATIS sin tarjeta → luego $10.000 + IVA/mes (o $100.000 + IVA/año con Certificación SII asistida gratis)\n\n👇 Comenta PRECIO y te pasamos el link directo.\n\n#SoloVendeChile #POSChile #ComercioDeBarrio #BoletaSII #EmprendimientoChile",
+  "fb_first_comment": "💰 Mira el plan todo incluido ($10.000 + IVA/mes) y parte con 30 días GRATIS: https://solovende.cl/?utm_source=facebook&utm_medium=comment&utm_campaign=solovende-04#precios"
 }
