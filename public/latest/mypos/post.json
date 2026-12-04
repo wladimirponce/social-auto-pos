@@ -1,36 +1,36 @@
 {
-  "id": "mypos-03",
-  "day_label": "Miércoles · Compras con IA",
-  "badge": "STOCK SIN DIGITAR · MYPOS.CL",
-  "headline": "Sube la factura del proveedor y actualiza tu stock con IA",
-  "subheadline": "Deja de perder horas tipeando producto por producto cada vez que llega mercadería.",
+  "id": "mypos-04",
+  "day_label": "Jueves · Planes Claros",
+  "badge": "PLANES SIN PERMANENCIA",
+  "headline": "Crece sin que el precio de tu POS se dispare",
+  "subheadline": "En MyPOS no cobramos por cada usuario. Eliges tu plan según tus locales.",
   "bullets": [
-    "Sube la factura en PDF o foto desde tu computador",
-    "La IA reconoce productos, cantidades y costos",
-    "Tú revisas, confirmas y tu inventario queda al día"
+    "Start (1 local): $19.990 + IVA/mes",
+    "Pro (2 locales): $25.990 + IVA/mes · Más elegido",
+    "Cadena (3 locales): $29.990 + IVA/mes"
   ],
-  "card_title": "Ingreso de Compra · IA",
+  "card_title": "Todos los planes incluyen",
   "card_rows": [
     [
-      "Factura PDF",
-      "Reconocida en 8 seg",
+      "Boletas y Facturas SII",
+      "Incluidas ✓",
       "ok"
     ],
     [
-      "Ítems detectados",
-      "42 productos + costos",
+      "Usuarios adicionales",
+      "$0 extra",
       "ok"
     ],
     [
-      "Revisión final",
-      "Aprobada por dueño ✓",
+      "Contrato permanencia",
+      "Sin amarres",
       "ok"
     ]
   ],
-  "keyword": "STOCK",
-  "cta_banner": "Comenta STOCK y acelera tu inventario hoy",
-  "url": "https://mypos.cl/register?plan=mypos-start&utm_source=social&utm_medium=organic&utm_campaign=mypos-03",
-  "whatsapp_url": "https://wa.me/56949139266?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20control%20de%20stock%20con%20MyPOS",
-  "caption": "¿Cuántas horas a la semana pierdes digitando facturas de compra para actualizar tu inventario? 📦⏱️\n\nEn MyPOS.cl subes la factura en PDF o imagen y la IA reconoce productos, cantidades y costos automáticamente. Tú solo revisas y confirmas.\n\nMenos pega manual, cero quiebres de stock y márgenes siempre claros.\n\n👇 Comenta STOCK y te pasamos el link para activar MyPOS hoy.\n\n#ControlDeStock #InventarioChile #MyPOSChile #BotilleriasChile #MinimarketsChile #PymeChile",
-  "fb_first_comment": "📦 Empieza a controlar tu stock con IA en MyPOS.cl: https://mypos.cl/register?plan=mypos-start&utm_source=facebook&utm_medium=comment&utm_campaign=mypos-03"
+  "keyword": "PLAN",
+  "cta_banner": "Comenta PLAN y te enviamos la cotización exacta",
+  "url": "https://mypos.cl/#planes&utm_source=social&utm_medium=organic&utm_campaign=mypos-04",
+  "whatsapp_url": "https://wa.me/56949139266?text=Hola,%20quiero%20cotizar%20un%20plan%20de%20MyPOS",
+  "caption": "Muchos sistemas te cobran por cada cajero o te amarran con contratos largos. En MyPOS.cl es simple: pagas por local, no por usuario. 💼✅\n\n🔹 Start (1 local): $19.990 + IVA/mes\n🔹 Pro (2 locales): $25.990 + IVA/mes\n🔹 Cadena (3 locales): $29.990 + IVA/mes\n🔹 Escala (4+ locales): Desde $39.990 + IVA/mes\n\nIncluye POS completo, boletas y facturas SII, caja, stock, compras, reportes y Copiloto IA.\n\n👇 Comenta PLAN y te enviamos el link directo al plan ideal para tu negocio.\n\n#MyPOSChile #PuntoDeVentaChile #FacturacionElectronica #PymesChile #ComercioChile",
+  "fb_first_comment": "💳 Revisa todos los planes de MyPOS.cl aquí (sin permanencia): https://mypos.cl/?utm_source=facebook&utm_medium=comment&utm_campaign=mypos-04#planes\n💬 ¿Tienes 2+ locales? Cotiza por WhatsApp: https://wa.me/56949139266?text=Hola,%20quiero%20el%20plan%20MyPOS%20Pro"
 }
